@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Disable selection for everything except inputs & textareas */
+body,
+*:not(input):not(textarea) {
+  user-select: none;
+}
+
+/* Prevent dragging on everything */
+img,
+a,
+button {
+  -webkit-user-drag: none;
+  user-drag: none;
+}
+
+@layer base {
+  *:not(input):not(textarea) {
+    @apply select-none;
+  }
+  img,
+  a,
+  button {
+    @apply select-none;
+    -webkit-user-drag: none;
+    user-drag: none;
+  }
+}
