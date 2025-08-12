@@ -7,12 +7,12 @@ import './index.css'
 
 function AppWrapper() {
   useEffect(() => {
+    // user select none
     document.body.style.userSelect = 'none'
     document.querySelectorAll('img, a, button').forEach(el => {
       el.setAttribute('draggable', 'false')
     })
   }, [])
-
   return (
     <BrowserRouter>
       <App />
